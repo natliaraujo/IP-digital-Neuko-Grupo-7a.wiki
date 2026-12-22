@@ -1,4 +1,4 @@
-# IP digital - Neuko - Grupo 7a
+# IP digital Neuko Grupo 7a
 
 IP digital parametrizável para aquisição serial endereçada de EEG em até 64 canais.
 
@@ -17,9 +17,9 @@ O projeto do CI Expert 2026/2027 reúne endpoint, concentrador, modelo portátil
 |---|---|
 | Arquitetura, blocos e ordem de integração | [Arquitetura](Architecture) e [interfaces RTL](RTL-Interfaces) |
 | Configuração de canais, auxiliares e endereços | [Perfis de hardware](Hardware-Profiles) |
-| Regras do protocolo e aprovações pendentes | [Contrato em revisão](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/PROTOCOL-DRAFT.md) e [decisões](Protocol-Decisions) |
+| Regras do protocolo e aprovações pendentes | [Contrato em revisão](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/spec/PROTOCOL-DRAFT.md) e [decisões](Protocol-Decisions) |
 | Resultados esperados, modelo e regressão | [Critérios de aceite](Acceptance-Criteria) e [verificação](Verification) |
 | Orçamento, reset, scan e implantação acadêmica | [Temporização e DFT](Timing-and-DFT) |
-| Responsabilidades, marcos e evidências | [Equipe](Team), [roadmap](Roadmap) e [milestones](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/milestones) |
+| Responsabilidades, marcos e evidências | [Equipe](Team), [roadmap](Roadmap) e [milestones](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/milestones) |
 
-Atualize os guias em `docs/wiki/` na mesma PR que mudar uma instrução de contribuição ou comportamento descrito. Use a especificação versionada para detalhes normativos e o GitHub Project para status, datas e dependências. Os [documentos de decisão](https://github.com/natliaraujo/IP-digital-Neuko-Grupo-7a/blob/main/docs/spec/DECISIONS.md) identificam as hipóteses ainda em revisão.
+Atualize os guias em `docs/wiki/` na mesma PR que mudar uma instrução de contribuição ou comportamento descrito. Use a especificação versionada para detalhes normativos e o GitHub Project para status, datas e dependências. Os [documentos de decisão](https://github.com/natliaraujo/IPDigitalNeukoGrupo7a/blob/main/docs/spec/DECISIONS.md) identificam as hipóteses ainda em revisão.
