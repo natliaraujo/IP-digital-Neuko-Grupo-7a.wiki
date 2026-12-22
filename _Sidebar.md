@@ -1,4 +1,4 @@
-**IP digital - Neuko Grupo - 7a**
+**IP digital - Neuko - Grupo 7a**
 
 - [Início](Home)
 - [Ambiente de desenvolvimento](Development-Setup)
