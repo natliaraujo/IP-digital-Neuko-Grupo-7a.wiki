@@ -1,8 +1,12 @@
-**Neuko**
+**IP digital - Neuko**
 
 - [Início](Home)
-- [Ambiente](Development-Setup)
+- [Ambiente de desenvolvimento](Development-Setup)
 - [Como contribuir](Contributing)
+- [Branches e pull requests](Branches-and-Pull-Requests)
+- [Convenções de commits](Commit-Conventions)
+- [Código e documentação](Code-and-Documentation)
+- [Testes e comportamento](Tests-and-Behavior)
 
 **Arquitetura e validação**
 
@@ -15,11 +19,13 @@
 - [Verificação e modelo](Verification)
 - [Temporização e DFT](Timing-and-DFT)
 
-**Entrega**
+**Execução**
 
+- [Issues e dependências](Issues-and-Dependencies)
 - [Equipe](Team)
 - [Roadmap](Roadmap)
 - [Issues](https://github.com/natliaraujo/Neuko/issues)
-- [Kanban e linha do tempo](https://github.com/users/natliaraujo/projects/1)
+- [Kanban](https://github.com/users/natliaraujo/projects/1/views/1)
+- [Linha do tempo](https://github.com/users/natliaraujo/projects/1/views/2)
 - [Milestones](https://github.com/natliaraujo/Neuko/milestones)
 - [CI](https://github.com/natliaraujo/Neuko/actions)
